@@ -1,10 +1,8 @@
 ## About
 
-I’m a Web3 security researcher specializing in deep protocol analysis and Blockchain/DLT security. I work across a wide range of languages and ecosystems, including Rust, Go, Clarity, Vyper, and Solidity.
-
-I'm also co-founder of [Shred Security](https://shredsecurity.io), we secure DeFi protocols, L1/L2 infrastructure, and complex on-chain systems. And lately I've been building [TiedTo.io](https://tiedto.io), an on-chain Proof of Representation layer.
-
-Most of what I do is adversarial thinking, finding the things that break, and giving teams something they can actually use to harden their code.
+- Security Researcher
+- Co-Founder @ [Shred Security](https://shredsecurity.io/)
+- Co-Founder @ [TiedTo.io](https://tiedto.io/)
 
 ## Contact
 
