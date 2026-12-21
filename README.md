@@ -27,7 +27,7 @@ Most of what I do is adversarial thinking, finding the things that break, and gi
 | 12/2025       | Ratehopper     | Solidity        | DeFi, Aggregator | 3H, 4M, 6L      | [PDF](https://github.com/Shred-Security/audits/blob/main/Ratehopper/Ratehopper-Audit-Shred-01-2026.pdf)           |
 | 11/2025       | Must Finance  | Solidity        | DeFi, CDP        | 1H, 1M          | [PDF](https://github.com/Shred-Security/audits/blob/main/Mustang_Finance/Mustang-Audit-Shred-11-2025.pdf) |
 
-### Bug Bounty
+### Bug Bounties
 
 | Date          | Program       | Language        | Category                        | Severity        | Platform          | Write-up          |
 | ------------- | ------------- | -------------   | ------------------------------  | -------------   | -------------     | -------------     |
