@@ -16,6 +16,7 @@
 
 | Date          | Protocol       | Language        | Category         | Findings        | Report            |
 | ------------- | -------------  | -------------   | -------------    | -------------   | -------------     |
+| 12/2026       | Private        | Rust, Solidity  | Privacy, zk      | Private         | Private           | 
 | 11/2026       | Ratehopper     | Solidity        | DeFi, Aggregator   | 3L, 2I        | [PDF](https://github.com/Shred-Security/audits/blob/main/Ratehopper_5/RateHopper-Shred-Audit-11-2026.pdf)  | 
 | 10/2026       | Qist           | Solidity        | Murabaha (Islamic Concept)   | 1M, 5L, 5I    | [PDF](https://github.com/Shred-Security/audits/blob/main/Qist/Qist-Shred-Audit-10-2026.pdf)  | 
 | 09/2026       | Ratehopper     | Solidity        | DeFi, Aggregator | 5M, 5L, 1I      | [PDF](https://github.com/Shred-Security/audits/blob/main/Ratehopper_4/RateHopper4-Shred-Audit-09-2026.pdf)| 
